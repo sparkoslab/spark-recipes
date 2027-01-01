@@ -2,6 +2,8 @@
 
 **Category Winner:** Proves you can run **DeepSeek-V4.1-Flash-1214** on **ONE NVIDIA DGX Spark (128 GB)** with **ZERO kernel changes, ZERO `kho=off` boot flags, ZERO `spark-attic` reboot**, scoring **`9.18 / 10` across all 15 non-vision multi-turn tasks** (**`12` perfect `10.0`s**) and **`8.51 / 10` Bare Incident IQ** (edging Dual-Spark `8.50`!).
 
+> **Update, 2027-01-01:** MiaAI-Lab released `v2.0.0` of this recipe. Every score and speed on this page is from the first release, `b08c320`, with vision and drafting off. We have built `v2.0.0` but not benchmarked it: the maker asks for 117 to 118 GiB of free memory. The maker's own numbers for the full setup, first release against `v2.0.0`: 1 stream 34.0 -> 55.5 tok/s, 4 streams 59.8 -> 103.8 tok/s. That setup still needs `kho=off`, `spark-attic` and a Spark with no desktop and nothing else running. The commands below now check out the release we tested.
+
 ---
 
 ## Verified Benchmark Receipts (1× DGX Spark GB10)
@@ -33,6 +35,7 @@ By disabling the vision sidecar (`VISION=0`) and DSpark MTP draft weights (`DRAF
 # 1. Clone MiaAI-Lab's single-Spark DeepSeek-V4.1-Flash recipe
 git clone https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-One-DGX-Spark.git
 cd DeepSeek-V4.1-Flash-1214-One-DGX-Spark
+git checkout b08c320   # the release we measured
 
 # 2. Ensure ~297 GiB free on fast local NVMe for TP=1 packed Engram + prepared cache
 #    (do NOT place the packed Engram on external USB storage!)

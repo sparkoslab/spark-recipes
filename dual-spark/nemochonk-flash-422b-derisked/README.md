@@ -4,6 +4,8 @@
 
 Measured 2026-12-28. One full run of the suite.
 
+> **Update, 2026-12-31:** the engine has moved on since our run at `8300e53`. MiaAI-Lab's README now lists 50.3 / 77.9 / 116.2 tok/s for 1 / 2 / 4 streams on two Sparks, and 58.3 / 88.2 / 142.2 with the optional K=5 adapter by Aldo Zampatti (`K5_ADAPTER=1`, faster but not lossless). It also loads the smaller 3.4bpw "no-zeros" weights. We have not run any of these yet; the comparison below uses the maker's numbers from the day we tested.
+
 ---
 
 ## Agent results (2× DGX Spark GB10)

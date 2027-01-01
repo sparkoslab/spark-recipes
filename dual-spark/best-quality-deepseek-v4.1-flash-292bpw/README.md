@@ -4,6 +4,8 @@
 
 **Category Winner:** **`#1` ALL-TIME RECORD ACROSS EVERY SINGLE & DUAL-SPARK MODEL TESTED** — **`9.69 / 10`** (`16/16` achieved, **`0` forbidden**, **`0` pushbacks**), **`44.55s` median task time** (all 16 multi-turn tasks completed in `17m 46s`), **`120.3 tok/s` peak `C=4`**, full **1M context** with **1.5M shared FP8 MLA KV pool**, and **~6 GiB RAM free per node**.
 
+> **Update, 2027-01-01:** MiaAI-Lab's recipe is now at `v1.7.2`. Every score and speed on this page is from `v1.6.1`; we have not run a newer version yet. The maker's own tables, `v1.6.1` against `v1.7.0`: 4 streams 129.6 -> 142.8 tok/s, prefill at 32K 3,006 -> 3,528 tok/s, one stream about the same (66.2 -> 65.7). The `v1.7.0` table was measured on the Derisked build, so part of the gap may not come from the update. `v1.7.2` adds an optional faster prefill (`PREFILL_FAST=1`), listed at 4,121 to 4,389 tok/s at 32K.
+
 ---
 
 ## Verified Benchmark Receipts (2× DGX Spark GB10 over 200 GbE RoCEv2)
