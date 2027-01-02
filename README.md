@@ -1,11 +1,13 @@
 # Spark OS Lab — Local-First Personal AI Harness: Recipes & Benchmarks
 
-**Clean, approachable, user-friendly local open-source AI for everyone** — from the **16 GB or 32 GB Mac** already on your desk to **1× and 2× NVIDIA DGX Sparks (GB10)** bringing a frontier Claude/Neon-class experience home or to your business.
+[![License: free for personal use](https://img.shields.io/badge/license-PolyForm_Noncommercial_1.0.0-blue)](LICENSE) [![Commercial use: paid license](https://img.shields.io/badge/commercial_use-paid_license-orange)](COMMERCIAL_LICENSE.md)
 
-We are builders learning right alongside the community and sharing what actually works, what breaks, and every reproducible recipe for free — with full credit to every upstream model creator, quantizer, and inference engine author.
+**Clean, approachable, user-friendly local AI for everyone** — from the **16 GB or 32 GB Mac** already on your desk to **1× and 2× NVIDIA DGX Sparks (GB10)** bringing a frontier Claude/Neon-class experience home or to your business.
+
+We are builders learning right alongside the community and sharing what actually works, what breaks, and every reproducible recipe, free for personal use — with full credit to every upstream model creator, quantizer, and inference engine author.
 
 - **Interactive Leaderboard & Lab Hub:** [sparkoslab.github.io](https://sparkoslab.github.io)
-- **NEW — Build Your Own Spark OS (Step-by-Step Open-Source Guide):** [build-your-own-spark-os/README.md](build-your-own-spark-os/) *(From 5-minute phone control with `tmux` + Termius + Tailscale to one unified app for Claude, Gemini, Grok, ChatGPT & local `$0/mo` models)*
+- **NEW — Build Your Own Spark OS (Step-by-Step Guide):** [build-your-own-spark-os/README.md](build-your-own-spark-os/) *(From 5-minute phone control with `tmux` + Termius + Tailscale to one unified app for Claude, Gemini, Grok, ChatGPT & local `$0/mo` models)*
 - **Everyday Macs (16 GB & 24–32 GB Apple Silicon):** [mac-everyday/README.md](mac-everyday/) *(Firsthand Mac benchmark pass in progress — we only publish numbers we measure ourselves)*
 - **Spark OS Harness & Real-World UX Guide:** [harness-ux/README.md](harness-ux/) *(The model is the engine; the harness is the car — auto memory management, tool loop guards & plain-English UX picks)*
 - **Run Our Open Benchmark on Your Mac, GPU, or Spark:** [sparkoslab/spark-agent-bench](https://github.com/sparkoslab/spark-agent-bench)
@@ -129,4 +131,9 @@ Full credit belongs to the open-source researchers, quantizers, and engine autho
 ---
 
 ## License
-All documentation and original scripts in this repository are MIT-licensed. Every upstream model weight, quantization pack, and inference engine remains the intellectual property of its respective authors.
+
+**Free for personal use**: your home, your home lab, learning and hobby projects, under the [PolyForm Noncommercial License 1.0.0](LICENSE). **If you use the guides and scripts here to make money, you need a paid license**: [what counts, and how to get one](COMMERCIAL_LICENSE.md).
+
+Everything up to commit [`2aee0d1`](https://github.com/sparkoslab/spark-recipes/tree/2aee0d1) came out under MIT, and those copies stay MIT.
+
+Every upstream model weight, quantization pack, and inference engine remains the intellectual property of its respective authors.

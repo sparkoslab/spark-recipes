@@ -1,4 +1,4 @@
-# Build Your Own Spark OS — Open-Source Architecture Guide
+# Build Your Own Spark OS — Architecture Guide
 
 **Turn the computer already on your desk into a private, always-on personal AI system you can control from your phone anywhere on earth — starting in 5 minutes for free.**
 
@@ -147,7 +147,7 @@ Browse every verified launch flag and benchmark receipt in the **[Spark OS Lab L
 
 ## Level 4 — The Full Local Ecosystem (How Everything Connects)
 
-Spark OS is not one giant monolith — it is a set of small, swappable open-source building blocks connected by plain files and standard HTTP APIs. Swap any piece anytime.
+Spark OS is not one giant monolith — it is a set of small, swappable building blocks connected by plain files and standard HTTP APIs. Swap any piece anytime.
 
 ### 1. Model Serving + Agent Harness *(Live & Proven Today)*
 The model is the engine; the harness is the car.
