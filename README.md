@@ -10,8 +10,22 @@ We are builders learning right alongside the community and sharing what actually
 - **NEW — Build Your Own Spark OS (Step-by-Step Guide):** [build-your-own-spark-os/README.md](build-your-own-spark-os/) *(From 5-minute phone control with `tmux` + Termius + Tailscale to one unified app for Claude, Gemini, Grok, ChatGPT & local `$0/mo` models)*
 - **Everyday Macs (16 GB & 24–32 GB Apple Silicon):** [mac-everyday/README.md](mac-everyday/) *(Firsthand Mac benchmark pass in progress — we only publish numbers we measure ourselves)*
 - **Spark OS Harness & Real-World UX Guide:** [harness-ux/README.md](harness-ux/) *(The model is the engine; the harness is the car — auto memory management, tool loop guards & plain-English UX picks)*
-- **Run Our Open Benchmark on Your Mac, GPU, or Spark:** [sparkoslab/spark-agent-bench](https://github.com/sparkoslab/spark-agent-bench)
+- **Run Our Benchmark on Your Mac, GPU, or Spark:** [sparkoslab/spark-agent-bench](https://github.com/sparkoslab/spark-agent-bench)
 - **Daily Lab Drops:** [X (@sparkoslab)](https://x.com/sparkoslab) · [YouTube (@SparkOSLab)](https://www.youtube.com/@SparkOSLab) · [Instagram](https://www.instagram.com/sparkoslab/) · [TikTok](https://www.tiktok.com/@sparkoslab) · [Facebook](https://www.facebook.com/SparkOSLab)
+
+---
+
+## Quickstart: test your own local model in three commands
+
+No packages to install (Python 3.9+ and git):
+
+```bash
+git clone https://github.com/sparkoslab/spark-agent-bench
+cd spark-agent-bench
+python3 spark_agent_bench.py --self-test
+```
+
+Then run `python3 spark_agent_bench.py --url localhost:8000` against your own local server. Want the full 16-app local AI & homelab suite? Try [Spark OS](https://github.com/sparkoslab/spark-os) (`python3 -m spark_os serve --demo`).
 
 ---
 
@@ -121,7 +135,7 @@ See the full technical deep-dive in **[engines/shootout-2026-12/](engines/shooto
 
 ## Upstream Credits
 
-Full credit belongs to the open-source researchers, quantizers, and engine authors who made running frontier models on GB10 hardware possible:
+Full credit belongs to the upstream researchers, quantizers, and engine authors who made running frontier models on GB10 hardware possible:
 
 - **Model Creators:** [DeepSeek](https://github.com/deepseek-ai), [Meta / meta-models](https://huggingface.co/meta-models), [Mistral AI](https://mistral.ai), [Qwen](https://github.com/QwenLM), [Zhipu / Z.ai (GLM)](https://github.com/THUDM), [NVIDIA Nemotron](https://huggingface.co/nvidia)
 - **Inference Engines & Recipes:** [MiaAI-Lab](https://github.com/MiaAI-Lab) · [ashhart / TensorFold](https://github.com/ashhart/TensorFold) · [PlusTen-AI (Engine Plus)](https://github.com/PlusTen-AI) · [vcruz305 / REXL3](https://github.com/REXL3/REXL3) · [osaq295 / ALDRISE](https://github.com/Aldrise/aldrise-qwen4-spark) · [TheApathy / flux-engine](https://github.com/TheApathy/flux-engine) · [ggerganov / llama.cpp](https://github.com/ggml-org/llama.cpp) · [vLLM](https://github.com/vllm-project/vllm)
@@ -130,9 +144,13 @@ Full credit belongs to the open-source researchers, quantizers, and engine autho
 
 ---
 
+Found it useful? A star helps other people find it. Something broken? [Open an issue](https://github.com/sparkoslab/spark-recipes/issues).
+
+**Want the full offline field guide and multi-GPU benchmark pack?** See the [Dual-DGX Spark Local AI Field Guide](https://sparkoslab.github.io/kits/#field-guide), the [Local AI Agent Benchmark & Multi-GPU Ops Kit](https://sparkoslab.github.io/kits/#agent-eval), and our [zero-support homelab 3D print bundles](https://sparkoslab.github.io/prints/).
+
 ## License
 
-**Free for personal use**: your home, your home lab, learning and hobby projects, under the [PolyForm Noncommercial License 1.0.0](LICENSE). **If you use the guides and scripts here to make money, you need a paid license**: [what counts, and how to get one](COMMERCIAL_LICENSE.md).
+**Free for personal use**: your home, your home lab, learning and hobby projects, under the [PolyForm Noncommercial License 1.0.0](LICENSE). **If you use the guides and scripts here to make money, you need a paid license**: [what counts, and how to get one](COMMERCIAL_LICENSE.md) ([sparkoslab.github.io/licensing](https://sparkoslab.github.io/licensing/)).
 
 Everything up to commit [`2aee0d1`](https://github.com/sparkoslab/spark-recipes/tree/2aee0d1) came out under MIT, and those copies stay MIT.
 
